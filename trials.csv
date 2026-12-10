@@ -1,0 +1,6 @@
+trial_id,scenario,mode,success,travel_time_s,path_notes,collisions,avoidance_triggered,notes
+1,warehouse_world,reactive_scan,yes,25,Scanned while actors moved then turned near right shelf,0,yes,Turned clear near shelf boundary with moving actors present
+2,warehouse_world,reactive_scan,yes,20,Drove into open aisle and adjusted heading near obstacle,0,yes,Avoided close shelf/pallet contact
+3,warehouse_world,nav2_waypoints,yes,45,Completed waypoint sequence in warehouse layout,0,no,Nav2 controller drove path without cmd_vel conflict
+4,warehouse_shelves,reactive_scan,yes,18,Approached shelf obstacle and turned clear,0,yes,Reactive sector check triggered turn
+5,warehouse_shelves,reactive_scan,yes,22,Navigated near shelves and cleared front obstacle,0,yes,Maintained collision-free pass
